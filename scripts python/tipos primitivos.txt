@@ -1,0 +1,8 @@
+Python
+
+tipos primitivos
+
+*int= numeros inteiros
+*float= numeros reais
+*bool= True, False
+*str= palavras, textos
